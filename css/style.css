@@ -1,0 +1,116 @@
+
+body {
+  background-color: white;
+  background-image: url('../img/move.gif');
+  
+  background-size: cover;       
+  background-attachment: fixed; 
+  background-position: center; 
+}
+
+body {
+  margin: 0;
+}
+
+.heather {
+  width: 100%;
+}
+
+.containment {
+  width: 100%;
+  background-color: #1884ba;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.containment a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin: 0 20px;
+}
+
+
+p {
+outline-color:white;
+padding: 5px;
+color:white
+}
+
+.box h1 {
+  color: white;
+  margin-top: 10;
+  font-family: Tahoma, sans-serif;
+    margin-left: 20px;
+  text-align: center;
+}
+
+h2 {
+  color: white;
+  margin-left: 20px;
+  text-align: center;
+  font-family: arial, sans-serif;
+  text-decoration: none;
+  
+}
+
+.box {
+  width: 80%;
+  max-width: 700px;
+  padding: 100px;
+
+  background-color: #E37900;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  outline: 5px solid #FFEF52;
+
+  text-align: center;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+}
+
+
+
+.mutton-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.panelists {
+  display: inline-block;
+  width: 220px;
+  padding: 15px 0;
+
+  text-decoration: none;
+  text-align: center;
+
+  font-weight: bold;
+  color: white;
+
+  border: 2px solid white;
+  background-color: transparent;
+}
+
+
+.hox {
+  position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  text-align: center;
+}
+
+p.solid {outline-style: solid;
+background-color: #1884ba;}
